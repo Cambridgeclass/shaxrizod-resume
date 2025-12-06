@@ -1,0 +1,2 @@
+# shaxrizod-resume
+shaxrizod
